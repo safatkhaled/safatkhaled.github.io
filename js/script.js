@@ -3,7 +3,7 @@ const titles = [
   'Strategic Technology Leader',
   'Business Systems Analysis Director',
   'Certified Scrum Product Owner',
-  'Cloud & Microservices Architect',
+  'Software & Systems Engineering Leader',
 ];
 const typedEl = document.getElementById('typedTitle');
 let tIdx = 0, cIdx = 0, deleting = false;
